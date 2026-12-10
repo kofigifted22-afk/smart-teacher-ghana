@@ -7,189 +7,233 @@
 <title>Smart Teacher Ghana</title>
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #f4f7fb;
-    color: #222;
-}
-
-header {
-    background: #073b74;
-    color: white;
-    padding: 22px 15px;
-    text-align: center;
-}
-
-header h1 {
-    font-size: 27px;
-}
-
-nav {
-    background: #052c56;
-    padding: 14px;
-    text-align: center;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 8px;
-    display: inline-block;
-}
-
-.hero {
-    text-align: center;
-    padding: 55px 20px;
-    background: #dcecff;
-}
-
-.hero h2 {
-    color: #073b74;
-    font-size: 29px;
-    margin-bottom: 15px;
-}
-
-.hero p {
-    line-height: 1.7;
-}
-
-.container {
-    max-width: 1000px;
-    margin: auto;
-    padding: 25px 15px;
-}
-
-.container h2 {
-    text-align: center;
-    color: #073b74;
-    margin-bottom: 20px;
-}
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 18px;
-}
-
-.card {
-    background: white;
-    padding: 25px;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px #0001;
-}
-
-.card h3 {
-    color: #073b74;
-    margin-bottom: 12px;
-}
-
-.card p {
-    line-height: 1.6;
-}
-
-.price {
-    color: #087b42;
-    font-weight: bold;
-    margin-top: 12px;
-}
-
-.btn {
-    display: inline-block;
-    background: #087b42;
-    color: white;
-    padding: 11px 17px;
-    border-radius: 5px;
-    text-decoration: none;
-    margin-top: 15px;
-}
-
-footer {
-    background: #052c56;
-    color: white;
-    text-align: center;
-    padding: 22px;
-    margin-top: 30px;
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f7fb;color:#222;line-height:1.6}
+header{background:#073b74;color:white;text-align:center;padding:25px 15px}
+header h1{font-size:28px}
+nav{background:#052c56;padding:13px;text-align:center}
+nav a{color:white;text-decoration:none;margin:8px;display:inline-block}
+.hero{text-align:center;padding:50px 20px;background:#dcecff}
+.hero h2{color:#073b74;font-size:27px;margin-bottom:12px}
+.container{max-width:1000px;margin:auto;padding:30px 15px}
+.container h2{text-align:center;color:#073b74;margin-bottom:22px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;padding:23px;border-radius:10px;box-shadow:0 2px 8px #0001}
+.card h3{color:#073b74;margin-bottom:10px}
+.price{color:#087b42;font-weight:bold;margin-top:10px}
+.btn{display:inline-block;background:#087b42;color:white;padding:11px 17px;border:0;border-radius:5px;text-decoration:none;margin-top:12px;cursor:pointer;font-size:15px}
+form{background:white;padding:22px;border-radius:10px;max-width:550px;margin:auto;box-shadow:0 2px 8px #0001}
+form label{display:block;font-weight:bold;margin-top:14px}
+form input,form select{width:100%;padding:13px;margin-top:6px;border:1px solid #ccc;border-radius:5px;font-size:16px}
+.total{font-size:20px;color:#087b42;font-weight:bold;margin-top:18px}
+#message{margin-top:15px;font-weight:bold;overflow-wrap:anywhere}
+footer{background:#052c56;color:white;text-align:center;padding:22px;margin-top:30px}
 </style>
 </head>
 
 <body>
 
 <header>
-    <h1>Smart Teacher Ghana</h1>
-    <p>Teaching and Learning Resources</p>
+<h1>Smart Teacher Ghana</h1>
+<p>Teaching and Learning Resources</p>
 </header>
 
 <nav>
-    <a href="#home">Home</a>
-    <a href="#resources">Resources</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
+<a href="#home">Home</a>
+<a href="#resources">Resources</a>
+<a href="#order">Order</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
 </nav>
 
 <section class="hero" id="home">
-    <h2>Welcome to Smart Teacher Ghana</h2>
-    <p>Your trusted platform for quality teaching and learning resources in Ghana.</p>
-    <p>Find lesson plans, notes, schemes of work, assignments and examination materials.</p>
-    <a href="#resources" class="btn">Explore Resources</a>
+<h2>Welcome to Smart Teacher Ghana</h2>
+<p>Your trusted platform for quality teaching and learning resources in Ghana.</p>
+<p>Find lesson plans, notes, schemes of work and examination materials.</p>
+<a href="#resources" class="btn">Explore Resources</a>
 </section>
 
 <section class="container" id="resources">
-    <h2>Our Teaching Resources</h2>
+<h2>Our Teaching Resources</h2>
+<div class="cards">
 
-    <div class="cards">
+<div class="card">
+<h3>📘 Lesson Plans</h3>
+<p>Professional lesson plans for effective teaching.</p>
+<p class="price">GH₵5</p>
+<button class="btn" onclick="chooseResource('Lesson Plans')">Order Resource</button>
+</div>
 
-        <div class="card">
-            <h3>📘 Lesson Plans</h3>
-            <p>Professional lesson plans for effective teaching.</p>
-            <p class="price">From GH₵5</p>
-            <a href="#contact" class="btn">Order Resource</a>
-        </div>
+<div class="card">
+<h3>📚 Lesson Notes</h3>
+<p>Well-organised notes for different subjects and levels.</p>
+<p class="price">GH₵5</p>
+<button class="btn" onclick="chooseResource('Lesson Notes')">Order Resource</button>
+</div>
 
-        <div class="card">
-            <h3>📚 Lesson Notes</h3>
-            <p>Well-organised notes for different subjects and levels.</p>
-            <p class="price">From GH₵5</p>
-            <a href="#contact" class="btn">Order Resource</a>
-        </div>
+<div class="card">
+<h3>📋 Schemes of Work</h3>
+<p>Organised schemes for different subjects and levels.</p>
+<p class="price">GH₵10</p>
+<button class="btn" onclick="chooseResource('Schemes of Work')">Order Resource</button>
+</div>
 
-        <div class="card">
-            <h3>📋 Schemes of Work</h3>
-            <p>Organised schemes for different subjects and levels.</p>
-            <p class="price">From GH₵5</p>
-            <a href="#contact" class="btn">Order Resource</a>
-        </div>
+<div class="card">
+<h3>📝 Past Questions</h3>
+<p>Examination materials for effective preparation.</p>
+<p class="price">GH₵10</p>
+<button class="btn" onclick="chooseResource('Past Questions')">Order Resource</button>
+</div>
 
-        <div class="card">
-            <h3>📝 Assignments</h3>
-            <p>Academic assignments and educational materials.</p>
-            <p class="price">From GH₵5</p>
-            <a href="#contact" class="btn">Order Resource</a>
-        </div>
+<div class="card">
+<h3>🎓 College of Education</h3>
+<p>Academic resources for College of Education students.</p>
+<p class="price">GH₵15</p>
+<button class="btn" onclick="chooseResource('College of Education')">Order Resource</button>
+</div>
 
-    </div>
+<div class="card">
+<h3>📦 Complete Packages</h3>
+<p>Combined educational resource packages.</p>
+<p class="price">GH₵20</p>
+<button class="btn" onclick="chooseResource('Complete Packages')">Order Resource</button>
+</div>
+
+</div>
+</section>
+
+<section class="container" id="order">
+<h2>Place Your Order</h2>
+
+<form id="orderForm">
+<label>Full Name</label>
+<input type="text" id="name" required placeholder="Enter your full name">
+
+<label>Email Address</label>
+<input type="email" id="email" required placeholder="Enter your email">
+
+<label>Phone Number</label>
+<input type="tel" id="phone" required placeholder="Enter your phone number">
+
+<label>Select Educational Resource</label>
+<select id="resource" required>
+<option value="">Choose a resource</option>
+<option>Lesson Notes</option>
+<option>Lesson Plans</option>
+<option>Schemes of Work</option>
+<option>Past Questions</option>
+<option>College of Education</option>
+<option>Complete Packages</option>
+</select>
+
+<p class="total">Total: GH₵<span id="total">0</span></p>
+
+<button type="submit" class="btn" id="payButton">
+Proceed to Payment
+</button>
+
+<p id="message" role="status"></p>
+</form>
 </section>
 
 <section class="container" id="about">
-    <h2>About Us</h2>
-    <p>Smart Teacher Ghana provides teaching and learning resources for teachers, student teachers and learners across Ghana, including Colleges of Education.</p>
+<h2>About Us</h2>
+<p>Smart Teacher Ghana provides teaching and learning resources for teachers, student teachers and learners across Ghana, including Colleges of Education.</p>
 </section>
 
 <section class="container" id="contact">
-    <h2>Contact Us</h2>
-    <p>Contact Smart Teacher Ghana for enquiries and resource orders.</p>
-    <p>Ghana | Teaching and Learning Resources</p>
+<h2>Contact Us</h2>
+<p>Contact Smart Teacher Ghana for enquiries and resource orders.</p>
+<p>Ghana | Teaching and Learning Resources</p>
 </section>
 
 <footer>
-    <p>&copy; 2026 Smart Teacher Ghana. All Rights Reserved.</p>
+<p>&copy; 2026 Smart Teacher Ghana. All Rights Reserved.</p>
 </footer>
+
+<script>
+const prices = {
+"Lesson Notes":5,
+"Lesson Plans":5,
+"Schemes of Work":10,
+"Past Questions":10,
+"College of Education":15,
+"Complete Packages":20
+};
+
+const resource = document.getElementById("resource");
+const total = document.getElementById("total");
+const message = document.getElementById("message");
+const payButton = document.getElementById("payButton");
+
+function updatePrice(){
+total.textContent = prices[resource.value] || 0;
+}
+
+resource.addEventListener("change",updatePrice);
+
+function chooseResource(name){
+resource.value = name;
+updatePrice();
+document.getElementById("order").scrollIntoView({behavior:"smooth"});
+}
+
+document.getElementById("orderForm").addEventListener("submit",async function(e){
+e.preventDefault();
+
+const name = document.getElementById("name").value.trim();
+const email = document.getElementById("email").value.trim();
+const phone = document.getElementById("phone").value.trim();
+const selectedResource = resource.value;
+
+if(!prices[selectedResource]){
+message.textContent = "Please select a valid resource.";
+return;
+}
+
+payButton.disabled = true;
+payButton.textContent = "Connecting to Paystack...";
+message.textContent = "Please wait while we prepare your payment.";
+
+try{
+const response = await fetch("/api/initialize-payment",{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify({
+name:name,
+email:email,
+phone:phone,
+resource:selectedResource
+})
+});
+
+const text = await response.text();
+let data;
+
+try{
+data = JSON.parse(text);
+}catch{
+throw new Error("The server returned an invalid response. Please check the Vercel deployment.");
+}
+
+if(!response.ok){
+throw new Error(data.message || "Payment could not be started.");
+}
+
+if(!data.authorization_url){
+throw new Error("Payment link was not received.");
+}
+
+message.textContent = "Opening secure Paystack payment...";
+window.location.href = data.authorization_url;
+
+}catch(error){
+message.textContent = error.message;
+payButton.disabled = false;
+payButton.textContent = "Proceed to Payment";
+}
+});
+</script>
 
 </body>
 </html>
